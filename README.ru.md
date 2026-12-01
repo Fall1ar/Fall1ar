@@ -28,11 +28,9 @@
 
 ## 🚀 Чем занимаюсь
 
-- **[Проект]** — одна строка: что это и зачем.
-- **[Проект]** — одна строка: что это и зачем.
-- **[Проект]** — одна строка: что это и зачем.
-
-> ⚠️ Три пункта выше — заглушки. Замени их на свои реальные проекты.
+- **[Omni](https://github.com/Fall1ar/Omni)** — локальный десктопный менеджер плагинов на Tauri v2 + Rust: Python-плагины живут дочерними процессами и общаются по JSON-lines через stdin/stdout, есть Plugin Hub, Task Manager и три темы интерфейса.
+- **[vscode-deepseek](https://github.com/Fall1ar/vscode-deepseek)** — готовые конфиги, которые направляют VS Code, Claude Code и CLI-агентов на DeepSeek V4.1 Flash, плюс скрипты проверки маршрута и цены токенов.
+- **[dev-ideas](https://github.com/Fall1ar/dev-ideas)** — IDEA DECK, локальный блокнот для идей: статусы, подзадачи и канбан-доска, хранение локально с экспортом и импортом в JSON.
 
 ---
 
@@ -86,11 +84,6 @@
 
 <div align="center">
 
-**Telegram** [@your_handle](https://t.me/your_handle) · **Email** [your.email@example.com](mailto:your.email@example.com) · **GitHub** [@Fall1ar](https://github.com/Fall1ar)
+**Telegram** [@Fall1ar](https://t.me/Fall1ar) · **Email** [uldassaat@gmail.com](mailto:uldassaat@gmail.com) · **GitHub** [@Fall1ar](https://github.com/Fall1ar)
 
 </div>
-
-<!--
-  TODO: замени заглушки выше на реальные контакты.
-  Telegram: https://t.me/your_handle · Email: your.email@example.com
--->

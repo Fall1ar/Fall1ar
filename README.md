@@ -28,11 +28,9 @@
 
 ## 🚀 What I work on
 
-- **[Project]** — one line: what it is and why it exists.
-- **[Project]** — one line: what it is and why it exists.
-- **[Project]** — one line: what it is and why it exists.
-
-> ⚠️ The three items above are placeholders — replace them with your real projects.
+- **[Omni](https://github.com/Fall1ar/Omni)** — local desktop plugin manager on Tauri v2 + Rust: Python plugins run as child processes and talk JSON-lines over stdin/stdout, with a Plugin Hub, Task Manager and three UI themes.
+- **[vscode-deepseek](https://github.com/Fall1ar/vscode-deepseek)** — ready-made configs that route VS Code, Claude Code and CLI agents to DeepSeek V4.1 Flash, plus scripts that check the active route and the token price.
+- **[dev-ideas](https://github.com/Fall1ar/dev-ideas)** — IDEA DECK, a local-first notebook for ideas: statuses, subtasks and a kanban board, stored locally with JSON export/import.
 
 ---
 
@@ -86,11 +84,6 @@
 
 <div align="center">
 
-**Telegram** [@your_handle](https://t.me/your_handle) · **Email** [your.email@example.com](mailto:your.email@example.com) · **GitHub** [@Fall1ar](https://github.com/Fall1ar)
+**Telegram** [@Fall1ar](https://t.me/Fall1ar) · **Email** [uldassaat@gmail.com](mailto:uldassaat@gmail.com) · **GitHub** [@Fall1ar](https://github.com/Fall1ar)
 
 </div>
-
-<!--
-  TODO: replace the placeholders above with your real contacts.
-  Telegram: https://t.me/your_handle · Email: your.email@example.com
--->
