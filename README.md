@@ -47,15 +47,6 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white#gh-dark-mode-only)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=333333#gh-dark-mode-only)
 
-![Python](https://img.shields.io/badge/-Python-E7EDF7?style=flat&logo=python&logoColor=3776AB#gh-light-mode-only)
-![Rust](https://img.shields.io/badge/-Rust-F3E7E1?style=flat&logo=rust&logoColor=B7410E#gh-light-mode-only)
-![Tauri](https://img.shields.io/badge/-Tauri-FDE9EA?style=flat&logo=tauri&logoColor=FC414D#gh-light-mode-only)
-![TypeScript](https://img.shields.io/badge/-TypeScript-E6EEF8?style=flat&logo=typescript&logoColor=3178C6#gh-light-mode-only)
-![JavaScript](https://img.shields.io/badge/-JavaScript-FBF4DC?style=flat&logo=javascript&logoColor=323330#gh-light-mode-only)
-![Node.js](https://img.shields.io/badge/-Node.js-E8F3E4?style=flat&logo=nodedotjs&logoColor=5FA04E#gh-light-mode-only)
-![Git](https://img.shields.io/badge/-Git-FCEBE7?style=flat&logo=git&logoColor=F05032#gh-light-mode-only)
-![Linux](https://img.shields.io/badge/-Linux-FFF6D9?style=flat&logo=linux&logoColor=333333#gh-light-mode-only)
-
 </div>
 
 ---
