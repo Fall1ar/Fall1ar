@@ -1,80 +1,32 @@
-<!--
-  ────────────────────────────────────────────────────────────────
-  PROFILE README — Fall1ar
-  Edit freely: everything between the comments is yours to rewrite.
-
-  STATS CARDS: the official deployment github-readme-stats.vercel.app is
-  paused right now ("DEPLOYMENT_PAUSED"), so the cards point to a live
-  mirror with identical parameters. To go back to the official host —
-  replace "readme-stats-fast.vercel.app" with "github-readme-stats.vercel.app".
-
-  DARK / LIGHT: the stats cards switch via <picture> (your GitHub theme is
-  picked up automatically), the stack badges use the #gh-dark-mode-only /
-  #gh-light-mode-only fragments — one badge set per theme.
-  ────────────────────────────────────────────────────────────────
--->
-
 <div align="center">
 
-# 👋 Fall1ar
+# Fall1ar
 
-**Software developer** · Shymkent, Kazakhstan
-
-[English](README.md) · [Русский](README.ru.md)
+**Python learner building practical software**  
+Exploring systems, backend, and developer tools.
 
 </div>
 
 ---
 
-## 🚀 What I work on
+## About
 
-- **[Omni](https://github.com/Fall1ar/Omni)** — local desktop plugin manager on Tauri v2 + Rust: Python plugins run as child processes and talk JSON-lines over stdin/stdout, with a Plugin Hub, Task Manager and three UI themes.
-- **[vscode-deepseek](https://github.com/Fall1ar/vscode-deepseek)** — ready-made configs that route VS Code, Claude Code and CLI agents to DeepSeek V4.1 Flash, plus scripts that check the active route and the token price.
-- **[dev-ideas](https://github.com/Fall1ar/dev-ideas)** — IDEA DECK, a local-first notebook for ideas: statuses, subtasks and a kanban board, stored locally with JSON export/import.
+I learn by turning ideas into working software. Python is my current foundation, and I’m exploring Rust, JavaScript, and C++ while building up my Linux, Git, SQL, and Docker skills.
 
----
+I’m especially interested in practical developer tools, automation, and software that solves a real problem. My goal is to grow into technical work by shipping projects, improving them through feedback, and learning from the code behind them.
 
-## 🛠 Stack
+## Selected projects
 
-<div align="center">
+- **[OP — Pybricks mission tools](https://github.com/Fall1ar/OP )** — Python tools for building, testing, and running Pybricks robot missions, with a visual mission editor.
+- **[IDEA DECK](https://github.com/Fall1ar/dev-ideas )** — a local-first idea board with task steps and JSON export/import; ideas stay in the browser unless I choose to transfer them.
+- **[Other experiments](https://github.com/Fall1ar?tab=repositories )** — small projects and technical explorations.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white#gh-dark-mode-only)
-![Rust](https://img.shields.io/badge/-Rust-B7410E?style=flat&logo=rust&logoColor=white#gh-dark-mode-only)
-![Tauri](https://img.shields.io/badge/-Tauri-FC414D?style=flat&logo=tauri&logoColor=white#gh-dark-mode-only)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white#gh-dark-mode-only)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=323330#gh-dark-mode-only)
-![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white#gh-dark-mode-only)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white#gh-dark-mode-only)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=333333#gh-dark-mode-only)
+## What I’m learning
 
-</div>
+- **Programming:** Python, Rust, JavaScript, C++
+- **Tools and systems:** Linux, Git, SQL, Docker
+- **Focus:** building, testing, documenting, and improving useful software
 
----
+## Contact
 
-## 📊 Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api?username=Fall1ar&show_icons=true&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-stats-fast.vercel.app/api?username=Fall1ar&show_icons=true&theme=github_light">
-  <img alt="Fall1ar GitHub stats" src="https://readme-stats-fast.vercel.app/api?username=Fall1ar&show_icons=true&theme=github_light">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=Fall1ar&layout=compact&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=Fall1ar&layout=compact&theme=github_light">
-  <img alt="Fall1ar top languages" src="https://readme-stats-fast.vercel.app/api/top-langs/?username=Fall1ar&layout=compact&theme=github_light">
-</picture>
-
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-**Telegram** [@Fall1ar](https://t.me/Fall1ar) · **Email** [uldassaat@gmail.com](mailto:uldassaat@gmail.com) · **GitHub** [@Fall1ar](https://github.com/Fall1ar)
-
-</div>
+For project questions or suggestions, open an issue in the relevant repository.
