@@ -18,7 +18,6 @@ I’m especially interested in practical developer tools, automation, and softwa
 ## Selected projects
 
 - **[OP — Pybricks mission tools](https://github.com/Fall1ar/OP )** — Python tools for building, testing, and running Pybricks robot missions, with a visual mission editor.
-- **[IDEA DECK](https://github.com/Fall1ar/dev-ideas )** — a local-first idea board with task steps and JSON export/import; ideas stay in the browser unless I choose to transfer them.
 - **[Other experiments](https://github.com/Fall1ar?tab=repositories )** — small projects and technical explorations.
 
 ## What I’m learning
