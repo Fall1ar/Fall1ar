@@ -2,8 +2,11 @@
 
 # Fall1ar
 
-**Python learner building practical software**  
-Exploring systems, backend, and developer tools.
+**I turn ideas into working software.**
+
+Minecraft mods · desktop tools · developer utilities
+
+[![All repositories](https://img.shields.io/badge/GitHub-All%20repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Fall1ar?tab=repositories)
 
 </div>
 
@@ -11,21 +14,47 @@ Exploring systems, backend, and developer tools.
 
 ## About
 
-I learn by turning ideas into working software. Python is my current foundation, and I’m exploring Rust, JavaScript, and C++ while building up my Linux, Git, SQL, and Docker skills.
+I learn by shipping. Python is my foundation, and I keep widening the stack — Rust, JavaScript, C++, Java — by building things that actually run.
 
-I’m especially interested in practical developer tools, automation, and software that solves a real problem. My goal is to grow into technical work by shipping projects, improving them through feedback, and learning from the code behind them.
+I like software that solves a real problem and stays out of the way: mods that make games better, desktop tools that are a pleasure to use, and developer utilities that remove friction. My goal is to grow as an engineer by releasing real projects, taking feedback, and reading the code behind the tools I use.
 
-## Selected projects
+## Projects
 
-- **[OP — Pybricks mission tools](https://github.com/Fall1ar/OP )** — Python tools for building, testing, and running Pybricks robot missions, with a visual mission editor.
-- **[Other experiments](https://github.com/Fall1ar?tab=repositories )** — small projects and technical explorations.
+**[Nightfall](https://github.com/Fall1ar/NightFall)** — a Minecraft mod where every survived night makes hostile mobs stronger. Elite nights, blood moons, a boss bar, and 43 languages.
+`Java` `Fabric` `NeoForge` `Forge`
 
-## What I’m learning
+**[Omni](https://github.com/Fall1ar/Omni)** — local-first desktop plugin manager. A Rust core runs Python plugins over JSON-lines IPC, with a plugin registry, task manager, and three UI themes.
+`Rust` `Tauri v2` `Python` `JavaScript`
 
-- **Programming:** Python, Rust, JavaScript, C++
-- **Tools and systems:** Linux, Git, SQL, Docker
-- **Focus:** building, testing, documenting, and improving useful software
+**[coding-agent-routing](https://github.com/Fall1ar/coding-agent-routing)** — practical configs and scripts for routing coding agents to models through OpenRouter, with DeepSeek examples.
+`Configs` `PowerShell`
+
+**[OP](https://github.com/Fall1ar/OP)** — mission editor for Pybricks: a mission format with validation, archive build, and a field-map preview editor.
+`Python`
+
+## Toolbox
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Systems & tools**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Now
+
+- Growing **Nightfall** with new versions and mod loaders.
+- Reviving abandoned open-source Minecraft mods.
+- Going deeper into Rust, C++, Linux, SQL, and Docker.
 
 ## Contact
 
-For project questions or suggestions, open an issue in the relevant repository.
+Questions or suggestions? Open an issue in the relevant repository.
