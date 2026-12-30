@@ -20,17 +20,15 @@ I like software that solves a real problem and stays out of the way: mods that m
 
 ## Projects
 
-**[Nightfall](https://github.com/Fall1ar/NightFall)** — a Minecraft mod where every survived night makes hostile mobs stronger. Elite nights, blood moons, a boss bar, and 43 languages.
-`Java` `Fabric` `NeoForge` `Forge`
+**[Nightfall](https://github.com/Fall1ar/NightFall)** — a Minecraft mod where every survived night makes hostile mobs stronger, while the day stays vanilla.
 
-**[Omni](https://github.com/Fall1ar/Omni)** — local-first desktop plugin manager. A Rust core runs Python plugins over JSON-lines IPC, with a plugin registry, task manager, and three UI themes.
-`Rust` `Tauri v2` `Python` `JavaScript`
+**[Omni](https://github.com/Fall1ar/Omni)** — a local-first desktop plugin manager: discover, organize and run plugins from one native window.
 
-**[coding-agent-routing](https://github.com/Fall1ar/coding-agent-routing)** — practical configs and scripts for routing coding agents to models through OpenRouter, with DeepSeek examples.
-`Configs` `PowerShell`
+**[Memory Leak Fix Continued](https://github.com/Fall1ar/memoryleakfix-continued)** — an unofficial continuation of a memory leak fix mod, keeping its fixes alive on modern Minecraft.
 
-**[OP](https://github.com/Fall1ar/OP)** — mission editor for Pybricks: a mission format with validation, archive build, and a field-map preview editor.
-`Python`
+**[coding-agent-routing](https://github.com/Fall1ar/coding-agent-routing)** — practical configs and scripts for routing coding agents to models through OpenRouter.
+
+**[OP](https://github.com/Fall1ar/OP)** — a mission editor for Pybricks: build, validate and preview robot missions.
 
 ## Toolbox
 
